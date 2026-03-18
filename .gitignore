@@ -1,0 +1,14 @@
+# Ignore the virtual environment (too large for GitHub)
+.venv/
+venv/
+env/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore the raw dataset (it is better for users to download it from Kaggle)
+IMDB Dataset.csv
+
+# Ignore local system files
+.DS_Store
+Thumbs.db
